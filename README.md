@@ -52,7 +52,6 @@ The form allows students to enter their personal and academic details.
 6. View the success message.
 
 ## Author
-Divya Krishnamoorthi
+Divya K
 
-## Project
-Beginner Frontend – Day 4
+
